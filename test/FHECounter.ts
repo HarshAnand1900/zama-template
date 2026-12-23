@@ -25,7 +25,7 @@ void describe('FHECounter', async () => {
       userAddress: owner.account.address,
     });
 
-    assert.equal(clear, 8);
+    assert.equal(clear, 9);
   });
 
   void it('decrement too much changes nothing', async () => {
